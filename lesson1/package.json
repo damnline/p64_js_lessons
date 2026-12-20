@@ -1,0 +1,12 @@
+{
+  "name": "lesson1",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "run": "node lesson.js"
+  },
+  "keywords": [],
+  "author": "dsgnrr",
+  "license": "MIT",
+  "type": "commonjs"
+}
